@@ -1,0 +1,2004 @@
+{
+ "valid_from": "2026-11-13",
+ "valid_to": "2026-11-19",
+ "generated_at": "2026-11-14T23:55:50.666Z",
+ "source_note": "数据来自 Flipp 上三家 Richmond 门店本周 flyer（大统华 11/13–11/19、Superstore 11/12–11/18、88 11/13–11/19）；88 为图片版，已逐张读取；常备价查自大统华与 Superstore 官网（Richmond），两家官网均未找到 Neilson 2% 牛奶 4L，故记为未查到。",
+ "categories": [
+  {
+   "category": "青菜",
+   "products": [
+    {
+     "name_zh": "油菜心",
+     "name_en": "Yu Choy Sum",
+     "best_price": 1.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.68,
+       "price_text": "$1.68 /lb",
+       "raw_name": "Local Yue Choy Sum B.C."
+      },
+      {
+       "store": "TT",
+       "price": 1.98,
+       "price_text": "$1.98 /lb",
+       "raw_name": "YU-CHOY SUM"
+      }
+     ]
+    },
+    {
+     "name_zh": "黄洋葱 3磅",
+     "name_en": "Yellow Onions 3 LB",
+     "best_price": 1.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.88,
+       "price_text": "$1.88 /ea",
+       "raw_name": "Yellow Boiler Onion In Net 3LB"
+      },
+      {
+       "store": "SS",
+       "price": 2.94,
+       "price_text": "$2.94",
+       "raw_name": "FARMER'S MARKET™ YELLOW ONIONS, 3 LB"
+      }
+     ]
+    },
+    {
+     "name_zh": "青葱",
+     "name_en": "Green Onion",
+     "best_price": 1.98,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 1.98,
+       "price_text": "3 for $1.98",
+       "raw_name": "GREEN ONION"
+      },
+      {
+       "store": "88",
+       "price": 1.98,
+       "price_text": "3 for $1.98",
+       "raw_name": "Green Onion Bunch"
+      }
+     ]
+    },
+    {
+     "name_zh": "菜花",
+     "name_en": "Cauliflower",
+     "best_price": 2.28,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.28,
+       "price_text": "$2.28 /lb",
+       "raw_name": "Taiwan Cauliflower"
+      },
+      {
+       "store": "TT",
+       "price": 2.98,
+       "price_text": "$2.98 /lb",
+       "raw_name": "Fresh Cauliflower"
+      }
+     ]
+    },
+    {
+     "name_zh": "绍菜（大白菜）",
+     "name_en": "Siu Choy Napa Cabbage",
+     "best_price": 0.78,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 0.78,
+       "price_text": "$0.78 /lb",
+       "raw_name": "LOCAL SIU CHOY (NAPA) CABBAGE B.C."
+      }
+     ]
+    },
+    {
+     "name_zh": "芫荽",
+     "name_en": "Cilantro",
+     "best_price": 0.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 0.99,
+       "price_text": "$0.99",
+       "raw_name": "CILANTRO"
+      }
+     ]
+    },
+    {
+     "name_zh": "鸿喜菇 150g",
+     "name_en": "Shimeji Mushroom 150G",
+     "best_price": 1.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.48,
+       "price_text": "2 for $1.48",
+       "raw_name": "White/Brown Shimeji Mushroom 150G"
+      }
+     ]
+    },
+    {
+     "name_zh": "上海白菜苗",
+     "name_en": "Shanghai Bok Choy Mue",
+     "best_price": 1.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.68,
+       "price_text": "$1.68 /lb",
+       "raw_name": "LOCAL SHANGHAI BOK CHOY MUE B.C."
+      }
+     ]
+    },
+    {
+     "name_zh": "芫荽 3扎",
+     "name_en": "Cilantro Bunch",
+     "best_price": 1.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.68,
+       "price_text": "3 for $1.68",
+       "raw_name": "Cilantro Bunch"
+      }
+     ]
+    },
+    {
+     "name_zh": "西兰花",
+     "name_en": "Crown Broccoli",
+     "best_price": 1.98,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 1.98,
+       "price_text": "$1.98 /lb",
+       "raw_name": "CROWN BROCCOLI"
+      }
+     ]
+    },
+    {
+     "name_zh": "罗马番茄",
+     "name_en": "Roma Tomato",
+     "best_price": 2.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.48,
+       "price_text": "$2.48 /lb",
+       "raw_name": "LARGE ROMA TOMATO"
+      }
+     ]
+    },
+    {
+     "name_zh": "日本番薯",
+     "name_en": "Japanese Sweet Potato",
+     "best_price": 2.48,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 2.48,
+       "price_text": "$2.48 /lb",
+       "raw_name": "JAPANESE SWEET POTATO"
+      }
+     ]
+    },
+    {
+     "name_zh": "小土豆 680g",
+     "name_en": "Mini Potatoes 680 G",
+     "best_price": 2.98,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.98,
+       "price_text": "$2.98",
+       "raw_name": "PC® LITTLE GEMS® MINI MIXED, RED OR YELLOW POTATOES, 680 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "青豆",
+     "name_en": "Green Beans",
+     "best_price": 2.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.99,
+       "price_text": "$2.99 /lb",
+       "raw_name": "GREEN BEANS"
+      }
+     ]
+    },
+    {
+     "name_zh": "菠菜 283g",
+     "name_en": "Spinach 283g",
+     "best_price": 3,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 3,
+       "price_text": "$3.00",
+       "raw_name": "FARMER'S MARKET® SPINACH, 283 g"
+      }
+     ]
+    },
+    {
+     "name_zh": "甜豆/雪豆 200g",
+     "name_en": "Sugar Snap/Snow Pea 200Gr",
+     "best_price": 3.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.48,
+       "price_text": "2 for $3.48",
+       "raw_name": "Sugar Snap/Snow Pea Package 200Gr"
+      }
+     ]
+    },
+    {
+     "name_zh": "蘑菇 454g",
+     "name_en": "Mushrooms 454 G",
+     "best_price": 3.98,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 3.98,
+       "price_text": "$3.98",
+       "raw_name": "PC® MUSHROOMS WHOLE CREMINI OR WHITE, 454 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "英国黄瓜 3条",
+     "name_en": "English Cucumbers 3's",
+     "best_price": 3.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 3.99,
+       "price_text": "$3.99",
+       "raw_name": "FARMER'S MARKET™ ENGLISH CUCUMBERS, 3'S"
+      }
+     ]
+    },
+    {
+     "name_zh": "迷你胡萝卜 2磅",
+     "name_en": "Mini Carrots 2 LB",
+     "best_price": 4,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 4,
+       "price_text": "$4.00",
+       "raw_name": "FARMER'S MARKET™ MINI CARROTS, 2 LB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "肉类",
+   "products": [
+    {
+     "name_zh": "猪排（中心切）",
+     "name_en": "Pork Loin Centre-Cut Chops",
+     "best_price": 3.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.48,
+       "price_text": "$3.48 /lb",
+       "raw_name": "FRESH PORK LOIN CHOPS BONE IN CENTRE CUT"
+      },
+      {
+       "store": "SS",
+       "price": 7,
+       "price_text": "$7.00 /lb",
+       "raw_name": "PORK LOIN CENTRE-CUT CHOPS"
+      }
+     ]
+    },
+    {
+     "name_zh": "猪蹄",
+     "name_en": "Pork Hock",
+     "best_price": 1.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 1.97,
+       "price_text": "$1.97 /lb",
+       "raw_name": "PORK HOCK"
+      }
+     ]
+    },
+    {
+     "name_zh": "猪肩肉（连骨）",
+     "name_en": "Bone In Pork Shoulder Butt Roast",
+     "best_price": 2.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.88,
+       "price_text": "$2.88 /lb",
+       "raw_name": "Fresh Bone In Pork Shoulder Butt Roast"
+      }
+     ]
+    },
+    {
+     "name_zh": "猪肋排",
+     "name_en": "Pork Side Ribs",
+     "best_price": 2.88,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 2.88,
+       "price_text": "$2.88 /lb",
+       "raw_name": "Pork Side Ribs"
+      }
+     ]
+    },
+    {
+     "name_zh": "急冻鸭",
+     "name_en": "Frozen Utility Duck",
+     "best_price": 2.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.88,
+       "price_text": "$2.88 /lb",
+       "raw_name": "FROZEN UTILITY DUCK"
+      }
+     ]
+    },
+    {
+     "name_zh": "猪排（组合装）",
+     "name_en": "Pork Loin Combination Chops",
+     "best_price": 2.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.99,
+       "price_text": "$2.99 /lb",
+       "raw_name": "PORK LOIN COMBINATION CHOPS SIRLOIN, CENTRE-CUT AND RIB PORTION"
+      }
+     ]
+    },
+    {
+     "name_zh": "无骨猪肩胛上肉",
+     "name_en": "Boneless Pork Picnic Roast",
+     "best_price": 3.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.68,
+       "price_text": "$3.68 /lb",
+       "raw_name": "Fresh Boneless Pork Picnic Roast"
+      }
+     ]
+    },
+    {
+     "name_zh": "猪肩胛肉",
+     "name_en": "Pork Shoulder Blade Split",
+     "best_price": 3.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 3.97,
+       "price_text": "$3.97 /lb",
+       "raw_name": "PORK SHOULDER BLADE SPLIT"
+      }
+     ]
+    },
+    {
+     "name_zh": "鸡胸（连骨家庭装）",
+     "name_en": "Chicken Breast Bone In Family Pack",
+     "best_price": 4.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 4.88,
+       "price_text": "$4.88 /lb",
+       "raw_name": "Fresh Chicken Breast Bone In Family Pack"
+      }
+     ]
+    },
+    {
+     "name_zh": "无骨猪肩肉",
+     "name_en": "Pork Butt Roast Boneless",
+     "best_price": 5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 5,
+       "price_text": "$5.00 /lb",
+       "raw_name": "PORK BUTT ROAST BONELESS"
+      }
+     ]
+    },
+    {
+     "name_zh": "腊肠 375g",
+     "name_en": "Pork Sausage 375G",
+     "best_price": 5.28,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 5.28,
+       "price_text": "$5.28 /ea",
+       "raw_name": "Wing Wing Pork Sausage 375G"
+      }
+     ]
+    },
+    {
+     "name_zh": "西式香肠 375g",
+     "name_en": "Johnsonville Sausage 375G",
+     "best_price": 5.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 5.97,
+       "price_text": "$5.97 /ea",
+       "raw_name": "JOHNSONVILLE SAUSAGE, 375G"
+      }
+     ]
+    },
+    {
+     "name_zh": "瘦猪肉碎 454g",
+     "name_en": "Lean Ground Pork 454 G",
+     "best_price": 6,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6,
+       "price_text": "$6.00",
+       "raw_name": "PC LEAN GROUND PORK, 454 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "鸡胸（无骨去皮）",
+     "name_en": "Boneless Skinless Chicken Breast",
+     "best_price": 6.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 6.48,
+       "price_text": "$6.48 /lb",
+       "raw_name": "Fresh Boneless & Skinless Chicken Breast"
+      }
+     ]
+    },
+    {
+     "name_zh": "牛腱排（连骨）",
+     "name_en": "Bone In Beef Shanks Steak",
+     "best_price": 6.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 6.88,
+       "price_text": "$6.88 /lb",
+       "raw_name": "Fresh Bone In Beef Shanks Steak"
+      }
+     ]
+    },
+    {
+     "name_zh": "整鸡",
+     "name_en": "Whole Chicken",
+     "best_price": 6.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 6.97,
+       "price_text": "$6.97 /lb",
+       "raw_name": "WINGTAT CHICKEN KK"
+      }
+     ]
+    },
+    {
+     "name_zh": "鸡大腿",
+     "name_en": "Chicken Thighs",
+     "best_price": 7.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 7.5,
+       "price_text": "$7.50 /lb",
+       "raw_name": "CHICKEN THIGHS"
+      }
+     ]
+    },
+    {
+     "name_zh": "牛后腿肉",
+     "name_en": "Beef Outside Round Roast AA",
+     "best_price": 8.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 8.88,
+       "price_text": "$8.88 /lb",
+       "raw_name": "FRESH BEEF OUTSIDE ROUND ROAST AA"
+      }
+     ]
+    },
+    {
+     "name_zh": "猪肉碎",
+     "name_en": "Ground Pork",
+     "best_price": 8.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 8.97,
+       "price_text": "$8.97 /ea",
+       "raw_name": "RWA GROUND PORK"
+      }
+     ]
+    },
+    {
+     "name_zh": "羊肩肉卷 250g",
+     "name_en": "Sliced Lamb Shoulder Rolls 250G",
+     "best_price": 10.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 10.97,
+       "price_text": "$10.97 /ea",
+       "raw_name": "T&T SLICED LAMB SHOULDER ROLLS, 250G"
+      }
+     ]
+    },
+    {
+     "name_zh": "牛金钱腱",
+     "name_en": "Beef Heel Muscle",
+     "best_price": 11.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 11.48,
+       "price_text": "$11.48 /lb",
+       "raw_name": "FRESH BEEF DIGITAL HEEL MUSCLE"
+      }
+     ]
+    },
+    {
+     "name_zh": "牛肩胛眼肉排",
+     "name_en": "Beef Chuck Eye Steak AA",
+     "best_price": 11.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 11.88,
+       "price_text": "$11.88 /lb",
+       "raw_name": "Fresh Beef Chuck Eye Steak AA"
+      }
+     ]
+    },
+    {
+     "name_zh": "瘦牛肉碎 900g",
+     "name_en": "Lean Ground Beef 900 G",
+     "best_price": 11.88,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 11.88,
+       "price_text": "$11.88",
+       "raw_name": "LEAN GROUND BEEF, 2 PACK, 900 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "厚切培根 1kg",
+     "name_en": "Thick Cut Bacon 1 KG",
+     "best_price": 12.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 12.99,
+       "price_text": "$12.99",
+       "raw_name": "MITCHELL'S HERITAGE THICK CUT BACON, 1 KG"
+      }
+     ]
+    },
+    {
+     "name_zh": "牛肩胛排",
+     "name_en": "Beef Blade Steak",
+     "best_price": 14,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 14,
+       "price_text": "$14.00 /lb",
+       "raw_name": "BEEF BLADE STEAK OR ROAST"
+      }
+     ]
+    },
+    {
+     "name_zh": "安格斯牛小排",
+     "name_en": "Angus Beef Short Rib",
+     "best_price": 16.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 16.97,
+       "price_text": "$16.97 /lb",
+       "raw_name": "Angus Beef Short Rib (Fresh)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "水果",
+   "products": [
+    {
+     "name_zh": "爱妃苹果",
+     "name_en": "Envy Apple",
+     "best_price": 1.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.68,
+       "price_text": "$1.68 /lb",
+       "raw_name": "ENVY APPLE"
+      },
+      {
+       "store": "TT",
+       "price": 2.28,
+       "price_text": "$2.28 /lb",
+       "raw_name": "Cosmic Crisp/ Envy Apple"
+      }
+     ]
+    },
+    {
+     "name_zh": "富有柿",
+     "name_en": "Fuyu Persimmons",
+     "best_price": 1,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 1,
+       "price_text": "$1.00",
+       "raw_name": "FUYU PERSIMMONS"
+      }
+     ]
+    },
+    {
+     "name_zh": "大富有柿",
+     "name_en": "Fuyu Persimmon Large",
+     "best_price": 2.28,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.28,
+       "price_text": "$2.28 /lb",
+       "raw_name": "Fuyu Persimmon Large"
+      }
+     ]
+    },
+    {
+     "name_zh": "甘露梨",
+     "name_en": "Ganlu Pear",
+     "best_price": 2.88,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 2.88,
+       "price_text": "$2.88 /lb",
+       "raw_name": "GANLU PEAR"
+      }
+     ]
+    },
+    {
+     "name_zh": "牛油果 4个装",
+     "name_en": "Avocado In Net 4'S",
+     "best_price": 2.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.88,
+       "price_text": "$2.88 /ea",
+       "raw_name": "Avocado In Net 4'S"
+      }
+     ]
+    },
+    {
+     "name_zh": "无籽青葡萄",
+     "name_en": "Green Grape Seedless",
+     "best_price": 3.48,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 3.48,
+       "price_text": "$3.48 /lb",
+       "raw_name": "GREEN GRAPE (SEEDLESS)"
+      }
+     ]
+    },
+    {
+     "name_zh": "黑葡萄/红葡萄",
+     "name_en": "Black Grape/Red Grape",
+     "best_price": 3.68,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 3.68,
+       "price_text": "$3.68 /lb",
+       "raw_name": "BLACK GRAPE/ RED GRAPE"
+      }
+     ]
+    },
+    {
+     "name_zh": "吕宋芒果",
+     "name_en": "Ataulfo Mango",
+     "best_price": 3.88,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.88,
+       "price_text": "$3.88 /lb",
+       "raw_name": "ATAUFLO MANGO"
+      }
+     ]
+    },
+    {
+     "name_zh": "Ambrosia 苹果 5磅",
+     "name_en": "Ambrosia Apples 5 LB",
+     "best_price": 4.95,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 4.95,
+       "price_text": "$4.95",
+       "raw_name": "FARMER'S MARKET™ AMBROSIA APPLES, 5 LB"
+      }
+     ]
+    },
+    {
+     "name_zh": "蓝莓 11oz",
+     "name_en": "Blueberry Clamshell 11OZ",
+     "best_price": 5.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 5.68,
+       "price_text": "$5.68 /ea",
+       "raw_name": "Ozblu Blueberry Clamshell 11OZ"
+      }
+     ]
+    },
+    {
+     "name_zh": "啤梨/脐橙 5磅",
+     "name_en": "Bartlett Pears or Navel Oranges 5 LB",
+     "best_price": 6,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6,
+       "price_text": "$6.00",
+       "raw_name": "BARTLETT PEARS OR FARMER'S MARKET™ NAVEL ORANGES, 5 LB"
+      }
+     ]
+    },
+    {
+     "name_zh": "柠檬 3磅",
+     "name_en": "Lemons 3 LB",
+     "best_price": 6,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6,
+       "price_text": "$6.00",
+       "raw_name": "FARMER'S MARKET® LEMONS, 3 LB"
+      }
+     ]
+    },
+    {
+     "name_zh": "树熟芒果",
+     "name_en": "Tree Ripen Mango",
+     "best_price": 6.66,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 6.66,
+       "price_text": "$6.66 /lb",
+       "raw_name": "TREE RIPEN MANGO"
+      }
+     ]
+    },
+    {
+     "name_zh": "蓝莓 9.8oz",
+     "name_en": "Blueberries 9.8OZ",
+     "best_price": 6.88,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 6.88,
+       "price_text": "$6.88 /ea",
+       "raw_name": "BLUEBERRIES, 9.8OZ"
+      }
+     ]
+    },
+    {
+     "name_zh": "恐龙甜瓜",
+     "name_en": "Dino Melons",
+     "best_price": 8,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 8,
+       "price_text": "$8.00",
+       "raw_name": "PC DINO MELONS"
+      }
+     ]
+    },
+    {
+     "name_zh": "黄金奇异果 2磅",
+     "name_en": "Kiwi Sungold 2 LB",
+     "best_price": 10.88,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 10.88,
+       "price_text": "$10.88",
+       "raw_name": "KIWI SUNGOLD, 2 LB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "牛奶",
+   "products": [
+    {
+     "name_zh": "北海道牛乳 1L",
+     "name_en": "Hokkaido Milk Tetra 1L",
+     "best_price": 6.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 6.98,
+       "price_text": "$6.98 /ea",
+       "raw_name": "Yotsuba Premium Hokkaido Milk Tetra 1L"
+      }
+     ]
+    },
+    {
+     "name_zh": "香蕉牛奶饮品 200ml×6",
+     "name_en": "Binggrae Milk Drink 200MLX6",
+     "best_price": 7.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 7.97,
+       "price_text": "$7.97 /ea",
+       "raw_name": "BINGGRAE MILK DRINK, 200MLX6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "酸奶",
+   "products": [
+    {
+     "name_zh": "乳酪饮料 4瓶",
+     "name_en": "Wahaha Yogurt Drink 4PK",
+     "best_price": 1.68,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.68,
+       "price_text": "$1.68 /ea",
+       "raw_name": "WAHAHA YOGURT DRINK 4PK ORIGINAL"
+      }
+     ]
+    },
+    {
+     "name_zh": "益生菌酸奶 650g",
+     "name_en": "Probiotic Yogurt 650 G",
+     "best_price": 3.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 3.5,
+       "price_text": "$3.50",
+       "raw_name": "PC® PROBIOTIC YOGURT, 650 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "益生菌酸奶 8×100g",
+     "name_en": "Probiotic Yogurt 8X100 G",
+     "best_price": 4,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 4,
+       "price_text": "$4.00",
+       "raw_name": "PC® PROBIOTIC YOGURT, 8X100 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "开菲尔 1L",
+     "name_en": "Liberté Kefir 1 L",
+     "best_price": 5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 5,
+       "price_text": "$5.00",
+       "raw_name": "LIBERTÉ KEFIR REFRIGERATED, 1 L"
+      }
+     ]
+    },
+    {
+     "name_zh": "Activia 酸奶 12×100g",
+     "name_en": "Activia Yogurt 12X100 G",
+     "best_price": 5.96,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 5.96,
+       "price_text": "$5.96",
+       "raw_name": "ACTIVIA YOGURT, 12X100 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "希腊酸奶 650/750g",
+     "name_en": "Oikos Greek Yogurt Tubs",
+     "best_price": 6.46,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6.46,
+       "price_text": "$6.46",
+       "raw_name": "OIKOS GREEK YOGURT TUBS, 650/750 G"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "豆腐",
+   "products": [
+    {
+     "name_zh": "北方老豆腐 680g",
+     "name_en": "Superior Tofu Northern 680G",
+     "best_price": 2.18,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.18,
+       "price_text": "$2.18 /ea",
+       "raw_name": "Superior Tofu Northern 680G"
+      }
+     ]
+    },
+    {
+     "name_zh": "玉子豆腐 245g",
+     "name_en": "Egg Tofu Mandarin 245G",
+     "best_price": 2.38,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.38,
+       "price_text": "$2.38 /ea",
+       "raw_name": "Sunrise Egg Tofu Mandarin 245G"
+      }
+     ]
+    },
+    {
+     "name_zh": "豆腐 400g",
+     "name_en": "Soykei Tofu 400G",
+     "best_price": 3,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 3,
+       "price_text": "$3.00",
+       "raw_name": "SOYKEI TOFU, 400G"
+      }
+     ]
+    },
+    {
+     "name_zh": "炸豆腐 300g",
+     "name_en": "Sunrise Fried Tofu 300G",
+     "best_price": 3.48,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.48,
+       "price_text": "$3.48 /ea",
+       "raw_name": "SUNRISE FRIED TOFU 300G"
+      }
+     ]
+    },
+    {
+     "name_zh": "豆腐泡 160g",
+     "name_en": "Tofu Puffs 160G",
+     "best_price": 3.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 3.97,
+       "price_text": "$3.97 /ea",
+       "raw_name": "SUNRISE CHINESE STYLE TOFU PUFFS, 160G"
+      }
+     ]
+    },
+    {
+     "name_zh": "炸腐竹卷",
+     "name_en": "Fried Bean Curd Roll",
+     "best_price": 3.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 3.97,
+       "price_text": "$3.97 /ea",
+       "raw_name": "Superior Natural Fried Bean Curd Roll"
+      }
+     ]
+    },
+    {
+     "name_zh": "冻豆腐",
+     "name_en": "Frozen Tofu",
+     "best_price": 4.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 4.97,
+       "price_text": "2 for $4.97",
+       "raw_name": "Shang Hai Tan Frozen Tofu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "米",
+   "products": [
+    {
+     "name_zh": "巴斯马蒂米 4kg",
+     "name_en": "Daawat Basmati Rice 4 KG",
+     "best_price": 10.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 10.99,
+       "price_text": "$10.99",
+       "raw_name": "DAAWAT EVERYDAY BASMATI RICE, 4 KG"
+      }
+     ]
+    },
+    {
+     "name_zh": "巴斯马蒂米 10磅",
+     "name_en": "Lal Qilla Basmati Rice 10 LB",
+     "best_price": 11.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 11.99,
+       "price_text": "$11.99",
+       "raw_name": "LAL QILLA PREMIUM DEHRADUNI BASMATI RICE, 10 LB"
+      }
+     ]
+    },
+    {
+     "name_zh": "糯米",
+     "name_en": "Glutinous Rice",
+     "best_price": 12.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 12.97,
+       "price_text": "$12.97 /ea",
+       "raw_name": "Hydrangea Glutinous Rice"
+      }
+     ]
+    },
+    {
+     "name_zh": "寿司米 15磅",
+     "name_en": "Heiwa Calrose Sushi Rice 15LB",
+     "best_price": 14.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 14.98,
+       "price_text": "$14.98 /ea",
+       "raw_name": "HEIWA CALROSE SUSHI RICE 15LB"
+      }
+     ]
+    },
+    {
+     "name_zh": "加州糙米",
+     "name_en": "Diamond G California Brown Rice",
+     "best_price": 15.99,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 15.99,
+       "price_text": "$15.99 /ea",
+       "raw_name": "Diamond G California Brown Rice"
+      }
+     ]
+    },
+    {
+     "name_zh": "泰国香米 10磅",
+     "name_en": "Golden Elephant Thai Rice 10lb",
+     "best_price": 23.99,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 23.99,
+       "price_text": "$23.99 /ea",
+       "raw_name": "GOLDEN ELEPHANT THAI RICE, 10lb"
+      }
+     ]
+    },
+    {
+     "name_zh": "日本中粒米",
+     "name_en": "Sekka Medium Grain Rice",
+     "best_price": 28.99,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 28.99,
+       "price_text": "2 for $28.99",
+       "raw_name": "Sekka Select Medium Grain Rice"
+      }
+     ]
+    },
+    {
+     "name_zh": "茉莉香米 40磅",
+     "name_en": "Siam Elephant Jasmine Rice 40LB",
+     "best_price": 48.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 48.98,
+       "price_text": "$48.98 /ea",
+       "raw_name": "SIAM ELEPHANT JASMINE RICE 40LB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "面粉",
+   "products": [
+    {
+     "name_zh": "米粉/糯米粉/木薯粉 400g",
+     "name_en": "Erawan Rice Flour 400G",
+     "best_price": 1.28,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 1.28,
+       "price_text": "$1.28 /ea",
+       "raw_name": "ERAWAN TAPIOCA STARCH /GLUTINOUS RICE/RICE FLOUR 400G"
+      }
+     ]
+    },
+    {
+     "name_zh": "鹰嘴豆粉 1.81kg",
+     "name_en": "Sher Besan Flour 1.81 KG",
+     "best_price": 6.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6.5,
+       "price_text": "$6.50",
+       "raw_name": "SHER BESAN FLOUR, 1.81 KG"
+      }
+     ]
+    },
+    {
+     "name_zh": "Robin Hood 面粉 5kg",
+     "name_en": "Robin Hood Flour 5 KG",
+     "best_price": 8.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 8.99,
+       "price_text": "$8.99",
+       "raw_name": "ROBIN HOOD FLOUR, 5 KG"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "面包",
+   "products": [
+    {
+     "name_zh": "法式面包",
+     "name_en": "French Bread",
+     "best_price": 1.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 1.5,
+       "price_text": "$1.50",
+       "raw_name": "FRENCH BREAD, 383/568 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "肉桂卷 4个",
+     "name_en": "Cinnamon Buns 4's",
+     "best_price": 2,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2,
+       "price_text": "$2.00",
+       "raw_name": "IN-STORE BAKED CINNAMON BUNS, 4'S"
+      }
+     ]
+    },
+    {
+     "name_zh": "Country Harvest 面包 600g",
+     "name_en": "Country Harvest Bread 600 G",
+     "best_price": 2.98,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.98,
+       "price_text": "$2.98",
+       "raw_name": "COUNTRY HARVEST BREAD, 600 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "印度面包 300-400g",
+     "name_en": "Haldiram's Breads",
+     "best_price": 2.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.99,
+       "price_text": "$2.99",
+       "raw_name": "HALDIRAM'S BREADS, 300-400 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "蒸馒头/蒸糕",
+     "name_en": "Steamed Bun / Cake",
+     "best_price": 3,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3,
+       "price_text": "2 for $3.00",
+       "raw_name": "Steamed Bun with Black Sugar /Purple Potato Cake/Oat Cake"
+      }
+     ]
+    },
+    {
+     "name_zh": "法棍 325-400g",
+     "name_en": "Ace Bakery Baguette",
+     "best_price": 3.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 3.5,
+       "price_text": "$3.50",
+       "raw_name": "ACE BAKERY BAGUETTE, 325-400 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "肉桂葡萄干面包 468g",
+     "name_en": "Cinnamon Raisin Bread 468 G",
+     "best_price": 4,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 4,
+       "price_text": "$4.00",
+       "raw_name": "CINNAMON RAISIN BREAD, 468 G OR CHOCOLATE CROISSANTS, 5'S"
+      }
+     ]
+    },
+    {
+     "name_zh": "泰式奶茶旋纹面包 400g",
+     "name_en": "Thai Milk Tea Swirl Bread 400G",
+     "best_price": 4.5,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 4.5,
+       "price_text": "$4.50 /pack",
+       "raw_name": "THAI MILK TEA SWIRL BREAD, 400G"
+      }
+     ]
+    },
+    {
+     "name_zh": "奶油面包/Brioche",
+     "name_en": "PC Brioche Bread or Buns",
+     "best_price": 5.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 5.5,
+       "price_text": "$5.50",
+       "raw_name": "PC BRIOCHE BREAD OR BUNS, 270-400 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "丹麦吐司 450g",
+     "name_en": "Danich Loaf 450g",
+     "best_price": 12,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 12,
+       "price_text": "2 for $12.00",
+       "raw_name": "DANICH LOAF, 450g"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "油",
+   "products": [
+    {
+     "name_zh": "芝麻油 1.65L",
+     "name_en": "Kadoya Sesame Oil 1.65L",
+     "best_price": 19.47,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 19.47,
+       "price_text": "$19.47 /ea",
+       "raw_name": "KADOYA ROASTED SESAME OIL, 1.65L"
+      },
+      {
+       "store": "88",
+       "price": 19.98,
+       "price_text": "$19.98 /ea",
+       "raw_name": "Kadoya Pure Sesame Oil 1.65L"
+      }
+     ]
+    },
+    {
+     "name_zh": "橄榄油 750ml",
+     "name_en": "No Name Olive Oil 750 ML",
+     "best_price": 6,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6,
+       "price_text": "$6.00",
+       "raw_name": "NO NAME™ OLIVE OIL, 750 ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "Filippo Berio 橄榄油",
+     "name_en": "Filippo Berio Olive Oil",
+     "best_price": 12.99,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 12.99,
+       "price_text": "$12.99",
+       "raw_name": "FILIPPO BERIO OLIVE OIL, 500/750 ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "特级初榨橄榄油 750ml",
+     "name_en": "Kriti Gold's Extra Virgin Olive Oil 750 ML",
+     "best_price": 14,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 14,
+       "price_text": "$14.00",
+       "raw_name": "KRITI GOLD'S EXTRA VIRGIN OLIVE OIL, 750 ML"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "调料",
+   "products": [
+    {
+     "name_zh": "绍兴厨酒 640ml",
+     "name_en": "Aming Shaohsing Cooking Wine 640ML",
+     "best_price": 2.18,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.18,
+       "price_text": "$2.18 /ea",
+       "raw_name": "Aming Shaohsing Cooking Wine 640ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "鲜味生抽 500ml",
+     "name_en": "L.K.K Soy Sauce 500ML",
+     "best_price": 2.28,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 2.28,
+       "price_text": "$2.28 /ea",
+       "raw_name": "L.K.K Soy Sauce 500ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "美极鲜酱油",
+     "name_en": "Maggi Soy Sauce",
+     "best_price": 2.38,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 2.38,
+       "price_text": "$2.38 /ea",
+       "raw_name": "Maggi Soy Sauce"
+      }
+     ]
+    },
+    {
+     "name_zh": "生抽 1L",
+     "name_en": "Soy Sauce 1 L",
+     "best_price": 2.5,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.5,
+       "price_text": "$2.50",
+       "raw_name": "MARKA PINA OR SILVER SWAN SOY SAUCE, 1 L"
+      }
+     ]
+    },
+    {
+     "name_zh": "黑醋 600ml",
+     "name_en": "Kong Yen Black Vinegar 600ML",
+     "best_price": 2.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 2.97,
+       "price_text": "$2.97 /ea",
+       "raw_name": "KONG YEN BLACK VINEGAR, 600ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "熊猫牌蚝油 510g",
+     "name_en": "Lee Kum Kee Panda Oyster Sauce 510G",
+     "best_price": 3.28,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.28,
+       "price_text": "$3.28 /ea",
+       "raw_name": "LEE KUM KEE PANDA OYSTER SAUCE 510G"
+      }
+     ]
+    },
+    {
+     "name_zh": "甜辣酱 800g",
+     "name_en": "Cock Sweet Chili Sauce 800G",
+     "best_price": 3.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 3.97,
+       "price_text": "$3.97 /ea",
+       "raw_name": "COCK SWEET CHILI SAUCE FOR CHICKEN, 800G"
+      }
+     ]
+    },
+    {
+     "name_zh": "酱油+白醋套装 2×1L",
+     "name_en": "Marca Pina Soy Sauce & Vinegar 2X1L",
+     "best_price": 3.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.98,
+       "price_text": "$3.98 /ea",
+       "raw_name": "Marca Pina Value Pack Soy Sauce & Vinegar 2X1L"
+      }
+     ]
+    },
+    {
+     "name_zh": "蛋黄酱 591ml",
+     "name_en": "Hellmann's Real Mayonnaise 591ML",
+     "best_price": 3.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 3.98,
+       "price_text": "$3.98 /ea",
+       "raw_name": "HELLMANN'S REAL MAYONNAISE 591ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "韩式辣椒酱 500g",
+     "name_en": "Sempio Hot Pepper Paste 500G",
+     "best_price": 4.57,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 4.57,
+       "price_text": "$4.57 /ea",
+       "raw_name": "SEMPIO HOT PEPPER PASTE, 500G"
+      }
+     ]
+    },
+    {
+     "name_zh": "番茄酱/蛋黄酱",
+     "name_en": "Heinz Ketchup / Mayonnaise",
+     "best_price": 4.97,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 4.97,
+       "price_text": "$4.97",
+       "raw_name": "HEINZ KETCHUP 750ML/1L, MAYONNAISE 675 ML OR KRAFT MIRACLE WHIP, 650/890 ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "是拉差辣椒酱 714ml",
+     "name_en": "Huy Fong Sriracha Chili 714ML",
+     "best_price": 5.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 5.98,
+       "price_text": "$5.98 /ea",
+       "raw_name": "Huy Fong Sriracha Chili 714ML Squeeze Bottle"
+      }
+     ]
+    },
+    {
+     "name_zh": "海鲜酱",
+     "name_en": "Lee Kum Kee Hoisin Sauce",
+     "best_price": 6.47,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 6.47,
+       "price_text": "$6.47 /ea",
+       "raw_name": "LEE KUM KEE HOISIN SAUCE"
+      }
+     ]
+    },
+    {
+     "name_zh": "蛋黄酱 710-850ml",
+     "name_en": "Hellmann's Mayonnaise 710-850 ML",
+     "best_price": 6.49,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 6.49,
+       "price_text": "$6.49",
+       "raw_name": "HELLMANN'S MAYONNAISE, 710-850 ML"
+      }
+     ]
+    },
+    {
+     "name_zh": "海天鲜味生抽",
+     "name_en": "Haday Seasoned Soy Sauce",
+     "best_price": 7.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 7.97,
+       "price_text": "$7.97 /ea",
+       "raw_name": "Haday Seasoned Soy Sauce"
+      }
+     ]
+    },
+    {
+     "name_zh": "素蚝油 1000ml",
+     "name_en": "Vegan Mushroom Oyster Sauce 1000ML",
+     "best_price": 7.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 7.97,
+       "price_text": "$7.97 /ea",
+       "raw_name": "WJS VEGAN MUSHROOM OYSTER SAUCE, 1000ML"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "坚果",
+   "products": [
+    {
+     "name_zh": "葵花籽 260g",
+     "name_en": "Sunflower Seeds 260 G",
+     "best_price": 2.28,
+     "best_store": "SS",
+     "offers": [
+      {
+       "store": "SS",
+       "price": 2.28,
+       "price_text": "$2.28",
+       "raw_name": "CHACHEER OR CHA CHA SUNFLOWER SEEDS, 260 G"
+      }
+     ]
+    },
+    {
+     "name_zh": "香辣花生 320g",
+     "name_en": "Spicy Peanut 320G",
+     "best_price": 4.99,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 4.99,
+       "price_text": "$4.99 /box",
+       "raw_name": "SPICY PEANUT, 320G"
+      }
+     ]
+    },
+    {
+     "name_zh": "云南花生 200g",
+     "name_en": "Yunnan Peanuts 200G",
+     "best_price": 5.97,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 5.97,
+       "price_text": "$5.97 /ea",
+       "raw_name": "BESTORE YUNNAN PEANUTS, 200G"
+      }
+     ]
+    },
+    {
+     "name_zh": "红皮花生仁 400g",
+     "name_en": "Red Skin Peanut Kernel 400G",
+     "best_price": 6.5,
+     "best_store": "TT",
+     "offers": [
+      {
+       "store": "TT",
+       "price": 6.5,
+       "price_text": "2 for $6.50",
+       "raw_name": "KINGO RED SKIN PEANUT KERNEL, 400G"
+      }
+     ]
+    },
+    {
+     "name_zh": "核桃 700g",
+     "name_en": "Walnuts Halves & Pieces 700G",
+     "best_price": 9.98,
+     "best_store": "88",
+     "offers": [
+      {
+       "store": "88",
+       "price": 9.98,
+       "price_text": "$9.98 /ea",
+       "raw_name": "DAN-D PAK WALNUTS HALVES & PIECES 700G"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "staples": [
+  {
+   "key": "milk",
+   "grp": "牛奶",
+   "name_zh": "牛奶 4L",
+   "name_en": "Neilson 2% Milk 4L",
+   "spec": "Neilson 2% 4L",
+   "best_price": null,
+   "best_store": null,
+   "missing_stores": [
+    "TT",
+    "SS"
+   ],
+   "offers": []
+  },
+  {
+   "key": "eggs",
+   "grp": "鸡蛋",
+   "name_zh": "鸡蛋 12枚",
+   "name_en": "Large Eggs 12 pack",
+   "spec": "大号鸡蛋 12 枚",
+   "best_price": 4.26,
+   "best_store": "SS",
+   "missing_stores": [],
+   "offers": [
+    {
+     "store": "SS",
+     "kind": "web",
+     "price": 4.26,
+     "price_text": "$4.26 /ea",
+     "raw_name": "No Name Large Size Eggs 12 Pack"
+    },
+    {
+     "store": "TT",
+     "kind": "web",
+     "price": 6.19,
+     "price_text": "$6.19 /ea",
+     "raw_name": "T&T Large White Eggs (12pcs)"
+    },
+    {
+     "store": "SS",
+     "kind": "flyer",
+     "price": 6.5,
+     "price_text": "$6.50",
+     "raw_name": "PC FREE RUN BROWN EGGS LARGE, 12' S"
+    }
+   ]
+  },
+  {
+   "key": "bread",
+   "grp": "面包",
+   "name_zh": "吐司面包",
+   "name_en": "Sliced Toast Bread ~675g",
+   "spec": "切片吐司 约 675g 一条",
+   "best_price": 3.99,
+   "best_store": "SS",
+   "missing_stores": [],
+   "offers": [
+    {
+     "store": "SS",
+     "kind": "web",
+     "price": 3.99,
+     "price_text": "$3.99 /ea",
+     "raw_name": "D'Italiano Thick Slice Original White Bread 675 g"
+    },
+    {
+     "store": "TT",
+     "kind": "web",
+     "price": 5.29,
+     "price_text": "$5.29 /ea",
+     "raw_name": "D'Italiano Thick Slice (675g)"
+    }
+   ]
+  },
+  {
+   "key": "banana",
+   "grp": "水果",
+   "name_zh": "香蕉",
+   "name_en": "Banana",
+   "spec": "按 $/lb",
+   "best_price": 0.78,
+   "best_store": "SS",
+   "missing_stores": [],
+   "offers": [
+    {
+     "store": "SS",
+     "kind": "web",
+     "price": 0.78,
+     "price_text": "$0.78 /lb",
+     "raw_name": "Bananas, Bunch"
+    },
+    {
+     "store": "TT",
+     "kind": "web",
+     "price": 0.88,
+     "price_text": "$0.88 /lb",
+     "raw_name": "Fresh Banana (~3lbs)"
+    }
+   ]
+  },
+  {
+   "key": "apple",
+   "grp": "水果",
+   "name_zh": "苹果",
+   "name_en": "Gala Apple",
+   "spec": "Gala 苹果 · 按 $/lb",
+   "best_price": 1.68,
+   "best_store": "SS",
+   "missing_stores": [],
+   "offers": [
+    {
+     "store": "SS",
+     "kind": "web",
+     "price": 1.68,
+     "price_text": "$1.68 /lb",
+     "raw_name": "Orchard Run Gala Apples"
+    },
+    {
+     "store": "TT",
+     "kind": "web",
+     "price": 2.49,
+     "price_text": "$2.49 /lb",
+     "raw_name": "Gala Apple (2.8lbs)"
+    }
+   ]
+  },
+  {
+   "key": "orange",
+   "grp": "水果",
+   "name_zh": "橙子",
+   "name_en": "Navel Orange",
+   "spec": "脐橙 · 按 $/lb",
+   "best_price": 1.29,
+   "best_store": "TT",
+   "missing_stores": [],
+   "offers": [
+    {
+     "store": "TT",
+     "kind": "web",
+     "price": 1.29,
+     "price_text": "$1.29 /lb",
+     "raw_name": "Navel Oranges (~3lb)"
+    },
+    {
+     "store": "SS",
+     "kind": "web",
+     "price": 1.49,
+     "price_text": "$1.49 /lb",
+     "raw_name": "Navel Orange"
+    },
+    {
+     "store": "SS",
+     "kind": "flyer",
+     "price": 6,
+     "price_text": "$6.00",
+     "raw_name": "BARTLETT PEARS OR FARMER'S MARKET™ NAVEL ORANGES, 5 LB"
+    }
+   ]
+  },
+  {
+   "key": "grape",
+   "grp": "水果",
+   "name_zh": "葡萄",
+   "name_en": "Seedless Grapes",
+   "spec": "无籽葡萄 · 按 $/lb",
+   "best_price": 3.48,
+   "best_store": "TT",
+   "missing_stores": [],
+   "offers": [
+    {
+     "store": "TT",
+     "kind": "web",
+     "price": 3.48,
+     "price_text": "$3.48 /lb",
+     "raw_name": "GREEN GRAPE (SEEDLESS)"
+    },
+    {
+     "store": "SS",
+     "kind": "web",
+     "price": 3.49,
+     "price_text": "$3.49 /lb",
+     "raw_name": "Red Seedless Grapes"
+    }
+   ]
+  }
+ ]
+}
