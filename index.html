@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My APPs</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background:#F7F4EE; color:#3A332C; min-height:100vh;
+    display:flex; flex-direction:column; align-items:center;
+    padding:48px 20px 40px;
+  }
+  h1 { font-size:34px; letter-spacing:2px; margin-bottom:8px; }
+  .sub { color:#8A7D6D; font-size:14px; margin-bottom:40px; }
+  .grid { display:flex; flex-direction:column; gap:22px; width:100%; max-width:420px; }
+  a.card {
+    display:flex; align-items:center; gap:18px; text-decoration:none; color:inherit;
+    background:#F7F4EE; border-radius:24px; padding:24px 22px;
+    box-shadow: 8px 8px 16px rgba(163,150,132,.45), -6px -6px 14px rgba(255,255,255,.95), inset 1px 1px 0 rgba(255,255,255,.9);
+    transition: transform .15s ease;
+  }
+  a.card:active { transform: scale(.98); }
+  .icon {
+    width:64px; height:64px; flex:0 0 64px; border-radius:18px;
+    display:flex; align-items:center; justify-content:center; font-size:34px;
+    background:#F7F4EE;
+    box-shadow: inset 4px 4px 8px rgba(163,150,132,.35), inset -4px -4px 8px rgba(255,255,255,.95);
+  }
+  .name { font-size:20px; font-weight:700; margin-bottom:4px; }
+  .desc { font-size:13px; color:#8A7D6D; line-height:1.5; }
+  .arrow { margin-left:auto; font-size:22px; color:#C0B29E; }
+  footer { margin-top:auto; padding-top:44px; font-size:12px; color:#B4A88F; }
+</style>
+</head>
+<body>
+  <h1>My APPs</h1>
+  <div class="sub">点开就能用，不用装任何东西</div>
+  <div class="grid">
+    <a class="card" href="restaurant-picker/">
+      <div class="icon">🎰</div>
+      <div>
+        <div class="name">餐馆随机抽签器</div>
+        <div class="desc">今天吃哪家？拉一下拉杆，四城 1183 家餐馆里随机定一家，还能按就餐时间筛营业中的店。</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+    <a class="card" href="grocery-flyer/">
+      <div class="icon">🛒</div>
+      <div>
+        <div class="name">每周买菜 Flyer</div>
+        <div class="desc">Richmond 大统华、Superstore、88 三家本周特价合辑，12 类商品 + 日常常备比价，最低价一目了然。</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+  </div>
+  <footer>My APPs</footer>
+</body>
+</html>
