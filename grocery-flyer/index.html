@@ -338,7 +338,11 @@
         box-shadow: var(--shadow-tag);
       }
 
-      /* Category disc nav: 12 discs, two rows of six, all visible. */
+      /* View toggle （按类别 / 按商店）, glass chips like the store chips. */
+      .view-toggle { display: flex; gap: 8px; margin: 0 0 12px; }
+      .view-btn { flex: 1; min-width: 0; }
+
+      /* Category disc nav: 13 discs, rows of seven and six, all visible. */
       nav.cats {
         position: sticky;
         top: 0;
@@ -348,7 +352,7 @@
       }
       .cats-grid {
         display: grid;
-        grid-template-columns: repeat(6, 1fr);
+        grid-template-columns: repeat(7, 1fr);
         gap: 10px 4px;
       }
       .cat-cell {
@@ -365,8 +369,8 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        width: clamp(44px, 12.5vw, 58px);
-        height: clamp(44px, 12.5vw, 58px);
+        width: clamp(40px, 11vw, 58px);
+        height: clamp(40px, 11vw, 58px);
         border: 1px solid var(--glass-stroke);
         border-radius: 9999px;
         background:
@@ -547,7 +551,11 @@
         <span class="valid" id="week-valid"></span>
       </section>
 
-      <nav class="cats" aria-label="商品分类">
+      <nav class="cats" aria-label="排列方式与商品分类">
+        <div class="view-toggle" role="group" aria-label="排列方式">
+          <button type="button" class="chip view-btn selected" data-view="category" aria-pressed="true">按类别</button>
+          <button type="button" class="chip view-btn" data-view="store" aria-pressed="false">按商店</button>
+        </div>
         <div class="cats-grid" id="cats-grid"></div>
       </nav>
 
@@ -555,7 +563,7 @@
 
       <footer>
         <p id="source-note"></p>
-        <p>Flyer 价格来自三家超市本周公开 flyer（经 Flipp 汇总，88 Supermarket 为图片版 flyer 逐张读取）；「日常常备」为大统华与 Superstore 官网的日常标价（Richmond 门店口径，88 无网店，只在 flyer 出现时列价）。点商品下方的 T&amp;T / SS / 88 简写可看那一家的价格；★ 为最低价。实际价格以店内标价为准。</p>
+        <p>Flyer 价格来自三家超市本周公开 flyer（经 Flipp 汇总，88 Supermarket 为图片版 flyer 逐张读取）；标「日常价」的 7 样常备已并入对应类别，价格为大统华与 Superstore 官网的日常标价（Richmond 门店口径，88 无网店，只在 flyer 出现时列价）。「按商店」排列时，每家店只列该店为最低价的商品（并列最低的几家都会列），方便去一家店时照单买。点商品下方的 T&amp;T / SS / 88 简写可看那一家的价格；★ 为最低价。实际价格以店内标价为准。</p>
       </footer>
     </main>
 
@@ -581,10 +589,10 @@
         "面包": '<path d="M15.5 21 C11 19 9.8 12 14.2 9.2 C17.6 7 20.6 8.8 24 8.8 C27.4 8.8 30.4 7 33.8 9.2 C38.2 12 37 19 32.5 21 V36 A2.8 2.8 0 0 1 29.7 38.8 H18.3 A2.8 2.8 0 0 1 15.5 36 Z" fill="#e9b877"/><path d="M18.6 21.6 C15.6 20 15 15.4 17.8 13.4 C19.9 11.9 21.9 13 24 13 C26.1 13 28.1 11.9 30.2 13.4 C33 15.4 32.4 20 29.4 21.6 V34.2 A1.8 1.8 0 0 1 27.6 36 H20.4 A1.8 1.8 0 0 1 18.6 34.2 Z" fill="#fbeed3" stroke="none"/>',
         "油": '<rect x="20.5" y="8" width="7" height="6" rx="1.8" fill="#d99a5b"/><path d="M20 14 H28 V18.5 C31 20.8 33 24 33 28 V36.5 A3 3 0 0 1 30 39.5 H18 A3 3 0 0 1 15 36.5 V28 C15 24 17 20.8 20 18.5 Z" fill="#f0dda6"/><path d="M15 30 H33 V36.5 A3 3 0 0 1 30 39.5 H18 A3 3 0 0 1 15 36.5 Z" fill="#eac97c" stroke="none"/><rect x="19.5" y="23.5" width="9" height="6.5" rx="2" fill="#fdf6e0"/>',
         "调料": '<rect x="14" y="10.5" width="20" height="5.5" rx="2.75" fill="#cd7a52"/><path d="M16.5 16 H31.5 V36.5 A3.5 3.5 0 0 1 28 40 H20 A3.5 3.5 0 0 1 16.5 36.5 Z" fill="#f3e2cf"/><path d="M20 31.5 C20 25.5 25 22 30.5 23.5 C29.5 29.5 24.5 33 19.8 32.8 Z" fill="#da8b74"/><path d="M29.5 23.8 C29.8 21.8 31.3 20.5 33 20.3" stroke="#8fae7e"/>',
-        "坚果": '<path d="M24 9.5 C32.5 9.5 37.5 16.5 37.5 24.5 C37.5 33 31.5 39.5 24 39.5 C16.5 39.5 10.5 33 10.5 24.5 C10.5 16.5 15.5 9.5 24 9.5 Z" fill="#d3ab7d"/><path d="M24 11 C21.5 16 21.5 21 24 26 C26.5 21 26.5 16 24 11 Z" fill="#e2c491"/><path d="M24 26 C21.8 30 21.8 34.5 24 38 M15 16.5 C13.5 20 13.5 24 14.8 28 M33 16.5 C34.5 20 34.5 24 33.2 28" stroke="#b0824f"/>'
+        "坚果": '<path d="M24 9.5 C32.5 9.5 37.5 16.5 37.5 24.5 C37.5 33 31.5 39.5 24 39.5 C16.5 39.5 10.5 33 10.5 24.5 C10.5 16.5 15.5 9.5 24 9.5 Z" fill="#d3ab7d"/><path d="M24 11 C21.5 16 21.5 21 24 26 C26.5 21 26.5 16 24 11 Z" fill="#e2c491"/><path d="M24 26 C21.8 30 21.8 34.5 24 38 M15 16.5 C13.5 20 13.5 24 14.8 28 M33 16.5 C34.5 20 34.5 24 33.2 28" stroke="#b0824f"/>',
+        "蛋类": '<ellipse cx="24" cy="26" rx="11" ry="14" fill="#f6ecd7"/><path d="M18.5 19.5 C20 15 23 12.3 26 12.8" stroke="#d9c9a8"/>'
       };
-      var CATEGORY_ORDER = ["青菜", "肉类", "水果", "牛奶", "酸奶", "豆腐", "米", "面粉", "面包", "油", "调料", "坚果"];
-      var STAPLE_GROUP_ORDER = ["牛奶", "鸡蛋", "面包", "水果"];
+      var CATEGORY_ORDER = ["青菜", "肉类", "水果", "牛奶", "酸奶", "蛋类", "豆腐", "米", "面粉", "面包", "油", "调料", "坚果"];
 
       function esc(s) {
         return String(s == null ? "" : s)
@@ -630,20 +638,99 @@
           (CATEGORY_ICONS[name] || "") + "</g></svg>";
       }
 
-      var state = { category: null, picked: {} };
+      var STORE_ORDER = ["TT", "SS", "88"];
+      // Staples merge into their category (eggs get their own 蛋类）,
+      // matching the Space app; there is no separate 日常常备 section.
+      var STAPLE_CATEGORY = { "牛奶": "牛奶", "鸡蛋": "蛋类", "面包": "面包", "水果": "水果" };
 
-      function detailHtml(kind, offer) {
-        var isFlyer = kind === "product" || offer.kind === "flyer";
-        var kindTag = kind === "staple"
+      var state = { category: null, picked: {}, view: "category" };
+      var ITEMS_BY_ID = {};
+
+      function offerKey(o) {
+        return o.store + "|" + (o.kind || "flyer") + "|" + o.price + "|" + o.raw_name;
+      }
+      function bestPrice(item) {
+        if (!item.offers.length) return null;
+        return Math.min.apply(null, item.offers.map(function (o) { return o.price; }));
+      }
+
+      // One merged item list per category: flyer products plus the 7
+      // staples folded into their categories. A staple that duplicates a
+      // flyer product (same flyer offer: store + price + raw name) merges
+      // into that product's row, so the row shows website daily prices
+      // and flyer prices together instead of appearing twice.
+      function buildMerged() {
+        var byCat = {};
+        CATEGORY_ORDER.forEach(function (c) { byCat[c] = []; });
+        (DATA.categories || []).forEach(function (c) {
+          if (!byCat[c.category]) byCat[c.category] = [];
+          (c.products || []).forEach(function (p) {
+            byCat[c.category].push({
+              name_zh: p.name_zh, name_en: p.name_en, spec: null,
+              isStaple: false, missing_stores: [], category: c.category,
+              offers: (p.offers || []).map(function (o) {
+                return { store: o.store, kind: o.kind || "flyer", price: o.price, price_text: o.price_text, raw_name: o.raw_name };
+              })
+            });
+          });
+        });
+        (DATA.staples || []).forEach(function (s) {
+          var cat = STAPLE_CATEGORY[s.grp] || s.grp;
+          if (!byCat[cat]) byCat[cat] = [];
+          var sOffers = (s.offers || []).map(function (o) {
+            return { store: o.store, kind: o.kind || "web", price: o.price, price_text: o.price_text, raw_name: o.raw_name };
+          });
+          var target = null;
+          byCat[cat].forEach(function (it) {
+            if (target) return;
+            var keys = {};
+            it.offers.forEach(function (o) { keys[offerKey(o)] = true; });
+            var dup = sOffers.some(function (o) { return o.kind === "flyer" && keys[offerKey(o)]; });
+            if (dup) target = it;
+          });
+          if (target) {
+            var seen = {};
+            target.offers.forEach(function (o) { seen[offerKey(o)] = true; });
+            sOffers.forEach(function (o) { if (!seen[offerKey(o)]) target.offers.push(o); });
+            target.isStaple = true;
+            if (!target.spec) target.spec = s.spec;
+            target.missing_stores = (s.missing_stores || []).filter(function (st) {
+              return !target.offers.some(function (o) { return o.store === st; });
+            });
+          } else {
+            byCat[cat].push({
+              name_zh: s.name_zh, name_en: s.name_en, spec: s.spec,
+              isStaple: true, missing_stores: s.missing_stores || [], category: cat,
+              offers: sOffers
+            });
+          }
+        });
+        return CATEGORY_ORDER.map(function (c) {
+          var items = byCat[c] || [];
+          items.sort(function (a, b) {
+            var pa = bestPrice(a), pb = bestPrice(b);
+            if (pa == null && pb == null) return 0;
+            if (pa == null) return 1;
+            if (pb == null) return -1;
+            return pa - pb;
+          });
+          items.forEach(function (it, i) { it.uid = c + "-" + i; });
+          return { category: c, items: items };
+        });
+      }
+
+      function detailHtml(item, offer) {
+        var kindTag = item.isStaple
           ? '<span class="d-kind">' + (offer.kind === "flyer" ? "Flyer 特价" : "网站日常价") + "</span>"
           : "";
-        var rawLabel = kind === "staple" && offer.kind !== "flyer" ? "网站商品名" : "Flyer 原名";
+        var rawLabel = offer.kind === "flyer" ? "Flyer 原名" : "网站商品名";
         return '<p class="d-line"><span class="d-price">' + esc(offer.price_text) + "</span>" +
           '<span class="d-store">' + esc(storeLine(offer.store)) + "</span>" + kindTag + "</p>" +
           '<p class="d-raw">' + rawLabel + "：" + esc(offer.raw_name) + "</p>";
       }
 
-      function rowHtml(kind, item, rowId) {
+      function rowHtml(item) {
+        var rowId = item.uid;
         var offers = sortedOffers(item.offers || []);
         var info = tieInfo(offers);
         var pickedIdx = state.picked[rowId] || 0;
@@ -651,15 +738,15 @@
         var selected = offers[pickedIdx];
         var h = '<li class="row"><div class="row-top"><div class="row-names"><p class="row-name">' +
           esc(item.name_zh);
-        if (kind === "staple") {
+        if (item.isStaple) {
           h += '<span class="mini-tag clay-tag">日常价</span>';
         }
         var sc = storeCount(offers);
         if (sc > 1) {
-          h += '<span class="store-note">' + sc + (kind === "staple" ? " 家有价" : " 家有特价") + "</span>";
+          h += '<span class="store-note">' + sc + (item.isStaple ? " 家有价" : " 家有特价") + "</span>";
         }
         h += "</p>";
-        if (kind === "staple") {
+        if (item.isStaple) {
           h += '<p class="row-sub">' + esc(item.spec || "") + (item.name_en ? " · " + esc(item.name_en) : "") + "</p>";
         } else if (item.name_en) {
           h += '<p class="row-sub">' + esc(item.name_en) + "</p>";
@@ -686,16 +773,16 @@
             h += '<button type="button" class="' + cls + '" data-row="' + rowId + '" data-idx="' + i +
               '" aria-pressed="' + (i === pickedIdx) + '" aria-label="' + esc(aria) + '">' +
               esc(STORE_LABEL[o.store] || o.store);
-            if (kind === "staple" && o.kind === "flyer") h += '<span class="kind-tag">特价</span>';
+            if (item.isStaple && o.kind === "flyer") h += '<span class="kind-tag">特价</span>';
             if (cheapest) h += '<span class="star">★</span>';
             h += "</button>";
           });
           h += "</div>";
           if (selected) {
-            h += '<div class="clay-inset detail" id="detail-' + rowId + '">' + detailHtml(kind, selected) + "</div>";
+            h += '<div class="clay-inset detail" id="detail-' + rowId + '">' + detailHtml(item, selected) + "</div>";
           }
         }
-        if (kind === "staple" && item.missing_stores && item.missing_stores.length) {
+        if (item.isStaple && item.missing_stores && item.missing_stores.length) {
           h += '<p class="missing-line">' + item.missing_stores.map(function (s) {
             return esc(STORE_FULL[s] || s) + " 本周未查到";
           }).join("；") + "</p>";
@@ -717,48 +804,85 @@
         grid.innerHTML = h;
       }
 
+      function renderViewToggle() {
+        document.querySelectorAll(".view-btn").forEach(function (b) {
+          var on = b.getAttribute("data-view") === state.view;
+          b.classList.toggle("selected", on);
+          b.setAttribute("aria-pressed", on);
+        });
+      }
+
+      function sectionHtml(title, note, groups) {
+        var h = '<section aria-label="' + esc(title) + '"><div class="sec-head">' +
+          '<span class="pill clay-tag font-display">' + esc(title) + "</span>" +
+          '<span class="note">' + esc(note) + "</span></div>";
+        groups.forEach(function (g) {
+          if (g.title) {
+            h += '<h3 class="grp-head">' + esc(g.title) +
+              '<span class="note">' + g.items.length + ' 样</span></h3>';
+          }
+          h += '<ul class="rows clay-card">';
+          g.items.forEach(function (it) { h += rowHtml(it); });
+          h += "</ul>";
+        });
+        return h + "</section>";
+      }
+
       function renderContent() {
         var root = document.getElementById("content");
+        var cats = buildMerged();
+        ITEMS_BY_ID = {};
+        cats.forEach(function (c) {
+          c.items.forEach(function (it) { ITEMS_BY_ID[it.uid] = it; });
+        });
         var h = "";
 
-        // 日常常备 sits above the flyer categories, grouped 牛奶/鸡蛋/面包/水果.
-        var staples = DATA.staples || [];
-        if (staples.length) {
-          h += '<section aria-label="日常常备"><div class="sec-head">' +
-            '<span class="pill clay-tag font-display">日常常备</span>' +
-            '<span class="note">每周查大统华 / Superstore 官网日常价（Richmond）</span></div>';
-          STAPLE_GROUP_ORDER.forEach(function (g) {
-            var items = staples.filter(function (s) { return s.grp === g; });
-            if (!items.length) return;
-            h += '<h3 class="grp-head">' + esc(g) + '<span class="note">' + items.length + ' 样</span></h3>' +
-              '<ul class="rows clay-card">';
-            items.forEach(function (s, i) { h += rowHtml("staple", s, "st-" + g + "-" + i); });
-            h += "</ul>";
+        if (state.view === "store") {
+          // 按商店： each store lists only the items where it is the
+          // cheapest (ties appear under every tied store), grouped by
+          // category — the shopping list for that one store.
+          STORE_ORDER.forEach(function (store) {
+            var groups = [];
+            var total = 0;
+            cats.forEach(function (c) {
+              if (state.category && c.category !== state.category) return;
+              var items = c.items.filter(function (it) {
+                var best = bestPrice(it);
+                return best != null && it.offers.some(function (o) {
+                  return o.store === store && o.price === best;
+                });
+              });
+              if (items.length) {
+                groups.push({ title: c.category, items: items });
+                total += items.length;
+              }
+            });
+            h += sectionHtml(
+              storeLine(store),
+              total ? "共 " + total + " 样该在这家买（该店最低价）" : "本周没有该店最低的商品",
+              groups
+            );
           });
-          h += "</section>";
+        } else {
+          cats.forEach(function (c) {
+            if (state.category && c.category !== state.category) return;
+            h += sectionHtml(c.category, c.items.length + " 样", [{ title: null, items: c.items }]);
+          });
         }
-
-        var cats = DATA.categories || [];
-        cats.forEach(function (c, ci) {
-          if (state.category && c.category !== state.category) return;
-          h += '<section aria-label="' + esc(c.category) + '特价"><div class="sec-head">' +
-            '<span class="pill clay-tag font-display">' + esc(c.category) + "</span>" +
-            '<span class="note">' + c.products.length + ' 样</span></div><ul class="rows clay-card">';
-          c.products.forEach(function (p, pi) { h += rowHtml("product", p, "pr-" + ci + "-" + pi); });
-          h += "</ul></section>";
-        });
 
         root.innerHTML = h;
       }
 
-      function renderAll() { renderCats(); renderContent(); }
+      function renderAll() { renderViewToggle(); renderCats(); renderContent(); }
 
       function renderHeader() {
-        var total = (DATA.categories || []).reduce(function (n, c) { return n + c.products.length; }, 0);
+        var cats = buildMerged();
+        var total = cats.reduce(function (n, c) { return n + c.items.length; }, 0);
+        var staples = (DATA.staples || []).length;
         document.getElementById("week-title").textContent =
           fmtDate(DATA.valid_from) + " — " + fmtDate(DATA.valid_to);
         document.getElementById("week-sub").textContent =
-          "共 " + total + " 样特价 · 大统华 T&T / Superstore SS / 88 Supermarket · " +
+          "共 " + total + " 样（含 " + staples + " 样常备）· 大统华 T&T / Superstore SS / 88 Supermarket · " +
           fmtDateTime(DATA.generated_at) + " 生成";
         document.getElementById("week-valid").textContent =
           "有效期 " + DATA.valid_from + " – " + DATA.valid_to;
@@ -796,6 +920,12 @@
         init();
       }
 
+      document.querySelector(".view-toggle").addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-view]");
+        if (!btn) return;
+        state.view = btn.getAttribute("data-view");
+        renderAll();
+      });
       document.getElementById("cats-grid").addEventListener("click", function (e) {
         var btn = e.target.closest("[data-cat]");
         if (!btn) return;
@@ -809,27 +939,20 @@
         var rowId = btn.getAttribute("data-row");
         var idx = Number(btn.getAttribute("data-idx"));
         state.picked[rowId] = idx;
-        // Update only this row's chips + detail, in place.
-        var group = btn.parentElement;
-        group.querySelectorAll("button.chip").forEach(function (b) {
+        // Update only this row's chips + detail, in place. The same item
+        // can appear under several stores when tied for cheapest, so
+        // update every copy of the row on the page.
+        document.querySelectorAll('button.chip[data-row="' + rowId + '"]').forEach(function (b) {
           var on = Number(b.getAttribute("data-idx")) === idx;
           b.classList.toggle("selected", on);
           b.setAttribute("aria-pressed", on);
         });
-        var parts = rowId.split("-");
-        var item = null, kind = null;
-        if (parts[0] === "pr") {
-          kind = "product";
-          item = DATA.categories[Number(parts[1])].products[Number(parts[2])];
-        } else {
-          kind = "staple";
-          var grp = parts[1];
-          var items = (DATA.staples || []).filter(function (s) { return s.grp === grp; });
-          item = items[Number(parts[2])];
-        }
+        var item = ITEMS_BY_ID[rowId];
+        if (!item) return;
         var offers = sortedOffers(item.offers || []);
-        var detail = document.getElementById("detail-" + rowId);
-        if (detail && offers[idx]) detail.innerHTML = detailHtml(kind, offers[idx]);
+        document.querySelectorAll('[id="detail-' + rowId + '"]').forEach(function (detail) {
+          if (offers[idx]) detail.innerHTML = detailHtml(item, offers[idx]);
+        });
       });
     </script>
   </body>
