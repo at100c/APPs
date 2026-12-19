@@ -12,33 +12,33 @@
     <style>
       :root {
         color-scheme: light dark;
-        /* Neumorphism on warm off-white #F7F4EE: page and cards share the
+        /* Neumorphism on off-white #ECEAE6 (Space theme.css): page and cards share the
            same color; separation comes from dual soft shadows (white
            highlight top-left, warm gray shade bottom-right). Warm orange
            is the single accent, used sparingly. */
-        --bg: #f7f4ee;
-        --surface: #f7f4ee;
+        --bg: #eceae6;
+        --surface: #eceae6;
         --text: #3a3a38;
         --dim: #67645d;
-        --border: #e7e2d6;
+        --border: #dfdcd3;
         --accent: #b03a08;
         --price: #a63a09;
         --amber: #a34e07;
-        --tag: #fbf9f4;
+        --tag: #f1efe9;
         --tag-ink: #9a3412;
-        --chip: #efe9dd;
+        --chip: #e3e0d8;
         --shadow-card:
           -10px -10px 20px rgba(255, 255, 255, 0.9),
-          12px 12px 28px rgba(168, 158, 138, 0.5);
+          12px 12px 28px rgba(165, 159, 146, 0.5);
         --shadow-raised:
           -4px -4px 9px rgba(255, 255, 255, 0.9),
-          5px 5px 11px rgba(168, 158, 138, 0.55);
+          5px 5px 11px rgba(165, 159, 146, 0.55);
         --shadow-inset:
-          inset 5px 5px 11px rgba(168, 158, 138, 0.5),
+          inset 5px 5px 11px rgba(165, 159, 146, 0.5),
           inset -5px -5px 11px rgba(255, 255, 255, 0.8);
         --shadow-tag:
           -2px -2px 5px rgba(255, 255, 255, 0.9),
-          3px 3px 6px rgba(168, 158, 138, 0.5);
+          3px 3px 6px rgba(165, 159, 146, 0.5);
         --focus-ring:
           0 0 0 3px var(--bg),
           0 0 0 6px rgba(194, 65, 12, 0.55);
@@ -142,7 +142,7 @@
         );
         --shadow-disc:
           -5px -5px 11px rgba(255, 255, 255, 0.9),
-          6px 6px 13px rgba(168, 158, 138, 0.5);
+          6px 6px 13px rgba(165, 159, 146, 0.5);
       }
 
       @media (prefers-color-scheme: dark) {
@@ -292,7 +292,7 @@
         margin: 0 auto;
         padding: 0 12px 40px;
       }
-      @media (min-width: 640px) { main { padding: 0 16px 48px; } }
+      @media (min-width: 640px) { main { padding: 0 16px 40px; } .cats-grid { gap: 10px 6px; } }
 
       .clay-card {
         background: var(--surface);
@@ -315,34 +315,22 @@
         margin: 0;
         font-size: 14px;
         font-weight: 800;
-        letter-spacing: 0.04em;
+        letter-spacing: 0.025em;
         color: var(--accent);
       }
       .banner h1 {
         margin: 4px 0 0;
         font-size: 24px;
         font-weight: 600;
-        letter-spacing: 0.02em;
-        line-height: 1.3;
+        letter-spacing: 0.025em;
+        line-height: 1.25;
       }
       .banner .sub { margin: 4px 0 0; font-size: 14px; color: var(--dim); }
-      .banner .valid {
-        display: inline-block;
-        margin-top: 10px;
-        padding: 4px 12px;
-        border-radius: 999px;
-        background: var(--tag);
-        color: var(--tag-ink);
-        font-size: 13px;
-        font-weight: 800;
-        box-shadow: var(--shadow-tag);
-      }
 
       /* View toggle （按类别 / 按商店）, glass chips like the store chips. */
-      .view-toggle { display: flex; gap: 8px; margin: 0 0 12px; }
-      .view-btn { flex: 1; min-width: 0; }
-      .store-toggle { display: flex; flex-wrap: wrap; gap: 8px; }
-      .store-btn { flex: 1 1 40%; min-width: 0; }
+      .view-toggle { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+      .store-toggle { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+      .source-note { margin: 12px 0 0; font-size: 12px; line-height: 1.625; color: var(--dim); }
 
       /* Category disc nav: 13 discs, rows of seven and six, all visible. */
       nav.cats {
@@ -350,7 +338,7 @@
         top: 0;
         z-index: 10;
         background: var(--bg);
-        padding: 12px 0 10px;
+        padding: 12px 0;
       }
       .cats-grid {
         display: grid;
@@ -371,8 +359,8 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        width: clamp(40px, 11vw, 58px);
-        height: clamp(40px, 11vw, 58px);
+        width: clamp(44px, 12.5vw, 58px);
+        height: clamp(44px, 12.5vw, 58px);
         border: 1px solid var(--glass-stroke);
         border-radius: 9999px;
         background:
@@ -407,6 +395,9 @@
         color: var(--text);
       }
       .cat-label-active { color: var(--cat-label-active); }
+      .cat-cell-off { cursor: default; }
+      .cat-cell-off .cat-disc { opacity: 0.42; filter: saturate(0.55); }
+      .cat-label-off { opacity: 0.45; }
 
       /* Section headings */
       .sec-head {
@@ -427,7 +418,7 @@
       .sec-head .note { font-size: 14px; font-weight: 600; color: var(--dim); }
       .grp-head {
         margin: 0;
-        padding: 10px 4px 6px;
+        padding: 8px 4px 6px;
         font-size: 16px;
         font-weight: 800;
       }
@@ -438,7 +429,7 @@
       li.row:last-child { border-bottom: none; }
       .row-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
       .row-names { min-width: 0; }
-      .row-name { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
+      .row-name { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.375; }
       .row-name .mini-tag {
         display: inline-block;
         margin-left: 8px;
@@ -447,7 +438,7 @@
         background: var(--tag);
         padding: 2px 8px;
         font-size: 12px;
-        font-weight: 800;
+        font-weight: 700;
         color: var(--tag-ink);
       }
       .row-name .store-note {
@@ -476,7 +467,7 @@
         color: var(--tag-ink);
         box-shadow: var(--shadow-tag);
       }
-      .price-num { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: var(--price); }
+      .price-num { font-size: 24px; font-weight: 700; letter-spacing: -0.025em; color: var(--price); }
       .best-store-line { margin: 4px 0 0; font-size: 12px; font-weight: 600; color: var(--dim); }
       .not-found { margin: 0; font-size: 16px; font-weight: 800; color: var(--dim); }
 
@@ -487,7 +478,7 @@
         border-radius: 16px;
         padding: 8px 20px;
         font-size: 16px;
-        font-weight: 800;
+        font-weight: 700;
         color: var(--text);
         background:
           var(--glass-spec),
@@ -536,7 +527,9 @@
       .missing-line { margin: 8px 0 0; font-size: 14px; color: var(--dim); }
 
       footer { padding: 24px 4px 0; }
-      footer p { margin: 0 0 8px; font-size: 12px; line-height: 1.7; color: var(--dim); }
+      footer p { margin: 0; font-size: 12px; line-height: 1.625; color: var(--dim); }
+      .store-line { margin: 2px 0 0; font-size: 14px; color: var(--dim); }
+      .empty-note { margin-top: 0; padding: 10px 14px; font-size: 14px; font-weight: 600; }
 
       @media (prefers-reduced-motion: reduce) {
         .chip, .cat-disc { transition: none; }
@@ -550,10 +543,6 @@
         <p class="kicker">本周特价 · Richmond</p>
         <h1 class="font-display" id="week-title">每周买菜 Flyer</h1>
         <p class="sub" id="week-sub"></p>
-        <span class="valid" id="week-valid"></span>
-      </section>
-
-      <nav class="cats" aria-label="排列方式与商品分类">
         <div class="view-toggle" role="group" aria-label="排列方式">
           <button type="button" class="chip view-btn selected" data-view="category" aria-pressed="true">按类别</button>
           <button type="button" class="chip view-btn" data-view="store" aria-pressed="false">按商店</button>
@@ -563,14 +552,17 @@
           <button type="button" class="chip store-btn" data-store="SS" aria-pressed="false">SS · Superstore</button>
           <button type="button" class="chip store-btn" data-store="88" aria-pressed="false">88 Supermarket</button>
         </div>
+        <p class="source-note" id="source-note"></p>
+      </section>
+
+      <nav class="cats" aria-label="商品分类">
         <div class="cats-grid" id="cats-grid"></div>
       </nav>
 
       <div id="content"></div>
 
       <footer>
-        <p id="source-note"></p>
-        <p>Flyer 价格来自三家超市本周公开 flyer（经 Flipp 汇总，88 Supermarket 为图片版 flyer 逐张读取）；标「日常价」的 7 样常备已并入对应类别，价格为大统华与 Superstore 官网的日常标价（Richmond 门店口径，88 无网店，只在 flyer 出现时列价）。「按商店」排列时，每家店只列该店为最低价的商品（并列最低的几家都会列），方便去一家店时照单买。点商品下方的 T&amp;T / SS / 88 简写可看那一家的价格；★ 为最低价。实际价格以店内标价为准。</p>
+        <p>Flyer 价格来自三家超市本周公开 flyer（经 Flipp 汇总，88 Supermarket 为图片版 flyer 逐张读取）；牛奶、吐司、水果 常备已并入对应类别、鸡蛋单列「蛋类」，价格为大统华与 Superstore 官网的日常标价（Richmond 门店口径，88 无网店，只在 flyer 出现时列价）。「按商店」列出每样商品最便宜的那家店该买的 清单。点商品下方的 T&amp;T / SS / 88 简写可看那一家的价格；★ 为最低价。实际价格以店内标价为准。</p>
       </footer>
     </main>
 
@@ -585,6 +577,7 @@
       // Hand-drawn cartoon category icons (48x48 viewBox), muted fills,
       // one warm gray-brown outline so the set reads as a family.
       var CATEGORY_ICONS = {
+        "全部": '<path d="M17 20.5 Q24 9.5 31 20.5"/><rect x="8" y="19" width="32" height="4.6" rx="2.3" fill="#e8a869"/><path d="M10.5 23.6 H37.5 L34.9 36.4 A3 3 0 0 1 32 38.6 H16 A3 3 0 0 1 13.1 36.4 Z" fill="#f0bd85"/><path d="M18.5 27 V34.5 M24 27 V35.5 M29.5 27 V34.5" stroke="#d99a5b"/>',
         "青菜": '<path d="M22.5 37 C13 35.5 8.5 25.5 10.5 14.5 C20 14 24 25 22.5 37 Z" fill="#a9c795"/><path d="M25.5 37 C35 35.5 39.5 25.5 37.5 14.5 C28 14 24 25 25.5 37 Z" fill="#a9c795"/><path d="M24 39 C18.5 29 18.5 16.5 24 8.5 C29.5 16.5 29.5 29 24 39 Z" fill="#c6dfb2"/><rect x="19" y="36.5" width="10" height="5" rx="2.2" fill="#eef2df"/>',
         "肉类": '<path d="M13 15.5 C13 10 20 7.5 26.5 9.5 C35.5 7.5 40 13.5 38 21.5 C40 29.5 34 38 26 38 C16.5 39.5 10.5 32 12 24.5 C11 21 13 18.5 13 15.5 Z" fill="#e3a198"/><ellipse cx="25" cy="23.5" rx="7.5" ry="5.5" fill="#f7e0d8"/><circle cx="25" cy="23.5" r="2.4" fill="#eec9bd"/>',
         "水果": '<path d="M24 17.5 C20.5 12.5 10.5 13.5 10.5 23.5 C10.5 33 17.5 39.5 24 37.5 C30.5 39.5 37.5 33 37.5 23.5 C37.5 13.5 27.5 12.5 24 17.5 Z" fill="#e2988c"/><path d="M24 16.5 C24 12.5 26 9.5 29.5 8"/><path d="M25.5 11.5 C28 7.8 32.8 7.3 35.5 8.3 C34.8 12.3 30.8 14.8 26.8 13.8 Z" fill="#a9c795"/><ellipse cx="17.5" cy="22" rx="2.6" ry="4" fill="#f2beb2" stroke="none"/>',
@@ -597,9 +590,10 @@
         "油": '<rect x="20.5" y="8" width="7" height="6" rx="1.8" fill="#d99a5b"/><path d="M20 14 H28 V18.5 C31 20.8 33 24 33 28 V36.5 A3 3 0 0 1 30 39.5 H18 A3 3 0 0 1 15 36.5 V28 C15 24 17 20.8 20 18.5 Z" fill="#f0dda6"/><path d="M15 30 H33 V36.5 A3 3 0 0 1 30 39.5 H18 A3 3 0 0 1 15 36.5 Z" fill="#eac97c" stroke="none"/><rect x="19.5" y="23.5" width="9" height="6.5" rx="2" fill="#fdf6e0"/>',
         "调料": '<rect x="14" y="10.5" width="20" height="5.5" rx="2.75" fill="#cd7a52"/><path d="M16.5 16 H31.5 V36.5 A3.5 3.5 0 0 1 28 40 H20 A3.5 3.5 0 0 1 16.5 36.5 Z" fill="#f3e2cf"/><path d="M20 31.5 C20 25.5 25 22 30.5 23.5 C29.5 29.5 24.5 33 19.8 32.8 Z" fill="#da8b74"/><path d="M29.5 23.8 C29.8 21.8 31.3 20.5 33 20.3" stroke="#8fae7e"/>',
         "坚果": '<path d="M24 9.5 C32.5 9.5 37.5 16.5 37.5 24.5 C37.5 33 31.5 39.5 24 39.5 C16.5 39.5 10.5 33 10.5 24.5 C10.5 16.5 15.5 9.5 24 9.5 Z" fill="#d3ab7d"/><path d="M24 11 C21.5 16 21.5 21 24 26 C26.5 21 26.5 16 24 11 Z" fill="#e2c491"/><path d="M24 26 C21.8 30 21.8 34.5 24 38 M15 16.5 C13.5 20 13.5 24 14.8 28 M33 16.5 C34.5 20 34.5 24 33.2 28" stroke="#b0824f"/>',
-        "蛋类": '<ellipse cx="24" cy="26" rx="11" ry="14" fill="#f6ecd7"/><path d="M18.5 19.5 C20 15 23 12.3 26 12.8" stroke="#d9c9a8"/>'
+"蛋类": '<path d="M24 8.5 C29.5 8.5 34.5 17 34.5 26.5 C34.5 34.5 29.8 39.5 24 39.5 C18.2 39.5 13.5 34.5 13.5 26.5 C13.5 17 18.5 8.5 24 8.5 Z" fill="#faf3e3"/><circle cx="24" cy="27.5" r="6" fill="#f0c169" stroke="none"/>'
       };
-      var CATEGORY_ORDER = ["青菜", "肉类", "水果", "牛奶", "酸奶", "蛋类", "豆腐", "米", "面粉", "面包", "油", "调料", "坚果"];
+      var CATEGORY_ORDER = ["全部", "青菜", "肉类", "水果", "牛奶", "蛋类", "酸奶", "豆腐", "米", "面粉", "面包", "油", "调料", "坚果"];
+      var DATA_CATEGORIES = CATEGORY_ORDER.slice(1);
 
       function esc(s) {
         return String(s == null ? "" : s)
@@ -653,77 +647,97 @@
       var state = { category: null, picked: {}, view: "category", store: "TT" };
       var ITEMS_BY_ID = {};
 
-      function offerKey(o) {
-        return o.store + "|" + (o.kind || "flyer") + "|" + o.price + "|" + o.raw_name;
+      function normRaw(s) {
+        return String(s || "").trim().toLowerCase().replace(/\s+/g, " ");
       }
       function bestPrice(item) {
         if (!item.offers.length) return null;
         return Math.min.apply(null, item.offers.map(function (o) { return o.price; }));
       }
+      function cloneOffer(o, defaultKind) {
+        return { store: o.store, kind: o.kind || defaultKind, price: o.price, price_text: o.price_text, raw_name: o.raw_name };
+      }
 
-      // One merged item list per category: flyer products plus the 7
-      // staples folded into their categories. A staple that duplicates a
-      // flyer product (same flyer offer: store + price + raw name) merges
-      // into that product's row, so the row shows website daily prices
-      // and flyer prices together instead of appearing twice.
+      // One merged item list per category, matching the Space: flyer
+      // products first in source order, staple rows at the end of their
+      // category. A staple duplicating a flyer product (same flyer offer:
+      // store + price + raw name) merges into a staple row carrying both
+      // website daily prices and flyer prices; offers dedupe by
+      // store:kind keeping the lowest.
       function buildMerged() {
         var byCat = {};
-        CATEGORY_ORDER.forEach(function (c) { byCat[c] = []; });
+        DATA_CATEGORIES.forEach(function (c) { byCat[c] = { products: [], staples: [] }; });
         (DATA.categories || []).forEach(function (c) {
-          if (!byCat[c.category]) byCat[c.category] = [];
+          if (!byCat[c.category]) byCat[c.category] = { products: [], staples: [] };
           (c.products || []).forEach(function (p) {
-            byCat[c.category].push({
+            byCat[c.category].products.push({
               name_zh: p.name_zh, name_en: p.name_en, spec: null,
               isStaple: false, missing_stores: [], category: c.category,
-              offers: (p.offers || []).map(function (o) {
-                return { store: o.store, kind: o.kind || "flyer", price: o.price, price_text: o.price_text, raw_name: o.raw_name };
-              })
+              offers: (p.offers || []).map(function (o) { return cloneOffer(o, "flyer"); })
             });
           });
         });
         (DATA.staples || []).forEach(function (s) {
           var cat = STAPLE_CATEGORY[s.grp] || s.grp;
-          if (!byCat[cat]) byCat[cat] = [];
-          var sOffers = (s.offers || []).map(function (o) {
-            return { store: o.store, kind: o.kind || "web", price: o.price, price_text: o.price_text, raw_name: o.raw_name };
+          if (!byCat[cat]) byCat[cat] = { products: [], staples: [] };
+          var sOffers = (s.offers || []).map(function (o) { return cloneOffer(o, "web"); });
+          var dupIdx = -1;
+          byCat[cat].products.forEach(function (it, i) {
+            if (dupIdx >= 0) return;
+            var dup = sOffers.some(function (so) {
+              return so.kind === "flyer" && it.offers.some(function (po) {
+                return po.store === so.store &&
+                  Math.abs(po.price - so.price) < 0.005 &&
+                  normRaw(po.raw_name) === normRaw(so.raw_name);
+              });
+            });
+            if (dup) dupIdx = i;
           });
-          var target = null;
-          byCat[cat].forEach(function (it) {
-            if (target) return;
-            var keys = {};
-            it.offers.forEach(function (o) { keys[offerKey(o)] = true; });
-            var dup = sOffers.some(function (o) { return o.kind === "flyer" && keys[offerKey(o)]; });
-            if (dup) target = it;
-          });
-          if (target) {
-            var seen = {};
-            target.offers.forEach(function (o) { seen[offerKey(o)] = true; });
-            sOffers.forEach(function (o) { if (!seen[offerKey(o)]) target.offers.push(o); });
-            target.isStaple = true;
-            if (!target.spec) target.spec = s.spec;
-            target.missing_stores = (s.missing_stores || []).filter(function (st) {
-              return !target.offers.some(function (o) { return o.store === st; });
+          if (dupIdx >= 0) {
+            var product = byCat[cat].products.splice(dupIdx, 1)[0];
+            var byKey = {};
+            product.offers.concat(sOffers).forEach(function (o) {
+              var k = o.store + ":" + o.kind;
+              if (!byKey[k] || o.price < byKey[k].price) byKey[k] = o;
+            });
+            var offers = Object.keys(byKey).map(function (k) { return byKey[k]; });
+            byCat[cat].staples.push({
+              name_zh: s.name_zh,
+              name_en: product.name_en || s.name_en,
+              spec: product.name_zh !== s.name_zh
+                ? s.spec + " · 本周特价：" + product.name_zh
+                : s.spec,
+              isStaple: true,
+              missing_stores: (s.missing_stores || []).filter(function (st) {
+                return !offers.some(function (o) { return o.store === st; });
+              }),
+              category: cat,
+              offers: offers
             });
           } else {
-            byCat[cat].push({
+            byCat[cat].staples.push({
               name_zh: s.name_zh, name_en: s.name_en, spec: s.spec,
               isStaple: true, missing_stores: s.missing_stores || [], category: cat,
               offers: sOffers
             });
           }
         });
-        return CATEGORY_ORDER.map(function (c) {
-          var items = byCat[c] || [];
-          items.sort(function (a, b) {
-            var pa = bestPrice(a), pb = bestPrice(b);
-            if (pa == null && pb == null) return 0;
-            if (pa == null) return 1;
-            if (pb == null) return -1;
-            return pa - pb;
-          });
+        return DATA_CATEGORIES.map(function (c) {
+          var items = byCat[c].products.concat(byCat[c].staples);
           items.forEach(function (it, i) { it.uid = c + "-" + i; });
           return { category: c, items: items };
         });
+      }
+
+      function presentCategories() {
+        var present = { "全部": true };
+        (DATA.categories || []).forEach(function (c) {
+          if ((c.products || []).length) present[c.category] = true;
+        });
+        (DATA.staples || []).forEach(function (s) {
+          present[STAPLE_CATEGORY[s.grp] || s.grp] = true;
+        });
+        return present;
       }
 
       function detailHtml(item, offer) {
@@ -798,15 +812,51 @@
         return h;
       }
 
+      // 按商店 simplified shopping-list row, matching the Space: no store
+      // chips, no 最低 tag, no detail inset.
+      function storeRowHtml(item, offer) {
+        var tag = item.isStaple
+          ? (offer.kind === "flyer" ? "Flyer 特价" : "日常价")
+          : "Flyer 特价";
+        var h = '<li class="row"><div class="row-top"><div class="row-names">' +
+          '<p class="row-name">' + esc(item.name_zh) +
+          '<span class="mini-tag clay-tag">' + tag + "</span></p>";
+        if (item.isStaple) {
+          h += '<p class="row-sub">' + esc(item.spec || "") +
+            (item.name_en ? " · " + esc(item.name_en) : "") + "</p>";
+        } else if (item.name_en) {
+          h += '<p class="row-sub">' + esc(item.name_en) + "</p>";
+        }
+        h += '</div><p class="price-num font-display">' + fmtPrice(offer.price) + "</p></div>";
+        if (!item.isStaple) {
+          var others = sortedOffers(item.offers).filter(function (o) { return o.store !== state.store; });
+          if (others.length) {
+            h += '<p class="store-line">其他店：' + others.map(function (o) {
+              return esc((STORE_LABEL[o.store] || o.store) + " " + o.price_text);
+            }).join(" · ") + "</p>";
+          }
+        }
+        h += '<p class="store-line">' + esc(offer.price_text) + " · " +
+          (offer.kind === "flyer" ? "Flyer 原名：" : "网站商品名：") +
+          esc(offer.raw_name) + "</p></li>";
+        return h;
+      }
+
       function renderCats() {
         var grid = document.getElementById("cats-grid");
+        var present = presentCategories();
         var h = "";
         CATEGORY_ORDER.forEach(function (c) {
-          var active = state.category === c;
-          h += '<button type="button" class="cat-cell" data-cat="' + esc(c) + '" aria-pressed="' + active +
-            '" aria-label="显示' + esc(c) + '类商品"><span class="cat-disc' + (active ? " cat-disc-active" : "") +
+          var active = (state.category || "全部") === c;
+          var isPresent = !!present[c];
+          h += '<button type="button" class="cat-cell' + (isPresent ? "" : " cat-cell-off") +
+            '" data-cat="' + esc(c) + '" aria-pressed="' + active + '"' +
+            (isPresent ? "" : " disabled") +
+            ' aria-label="' + (isPresent ? "显示" + esc(c) + "类商品" : esc(c) + "类本周没有特价") +
+            '"><span class="cat-disc' + (active ? " cat-disc-active" : "") +
             '" aria-hidden="true">' + iconSvg(c) + '</span><span class="cat-label' +
-            (active ? " cat-label-active" : "") + '">' + esc(c) + "</span></button>";
+            (active ? " cat-label-active" : "") + (isPresent ? "" : " cat-label-off") +
+            '">' + esc(c) + "</span></button>";
         });
         grid.innerHTML = h;
       }
@@ -822,26 +872,7 @@
           b.classList.toggle("selected", on);
           b.setAttribute("aria-pressed", on);
         });
-        // Like the Space: 按类别 shows the category discs, 按商店 shows
-        // the store selector buttons instead.
         document.getElementById("store-toggle").hidden = state.view !== "store";
-        document.getElementById("cats-grid").hidden = state.view === "store";
-      }
-
-      function sectionHtml(title, note, groups) {
-        var h = '<section aria-label="' + esc(title) + '"><div class="sec-head">' +
-          '<span class="pill clay-tag font-display">' + esc(title) + "</span>" +
-          '<span class="note">' + esc(note) + "</span></div>";
-        groups.forEach(function (g) {
-          if (g.title) {
-            h += '<h3 class="grp-head">' + esc(g.title) +
-              '<span class="note">' + g.items.length + ' 样</span></h3>';
-          }
-          h += '<ul class="rows clay-card">';
-          g.items.forEach(function (it) { h += rowHtml(it); });
-          h += "</ul>";
-        });
-        return h + "</section>";
       }
 
       function renderContent() {
@@ -854,33 +885,60 @@
         var h = "";
 
         if (state.view === "store") {
-          // 按商店： the selected store lists only the items where it is
-          // the cheapest (ties appear under every tied store), grouped by
-          // category — the shopping list for that one store.
           var store = state.store;
           var groups = [];
           var total = 0;
           cats.forEach(function (c) {
-            var items = c.items.filter(function (it) {
+            if (state.category && c.category !== state.category) return;
+            var rows = [];
+            c.items.forEach(function (it) {
               var best = bestPrice(it);
-              return best != null && it.offers.some(function (o) {
-                return o.store === store && o.price === best;
+              if (best == null) return;
+              var mine = it.offers.filter(function (o) {
+                return o.store === store && Math.abs(o.price - best) < 0.005;
               });
+              if (!mine.length) return;
+              mine.sort(function (a, b) {
+                if (a.kind !== b.kind) return a.kind === "flyer" ? -1 : 1;
+                return a.price - b.price;
+              });
+              rows.push({ item: it, offer: mine[0] });
             });
-            if (items.length) {
-              groups.push({ title: c.category, items: items });
-              total += items.length;
+            rows.sort(function (a, b) { return a.offer.price - b.offer.price; });
+            if (rows.length) {
+              groups.push({ category: c.category, rows: rows });
+              total += rows.length;
             }
           });
-          h += sectionHtml(
-            storeLine(store),
-            total ? "共 " + total + " 样该在这家买（该店最低价）" : "本周没有该店最低的商品",
-            groups
-          );
+          var note = state.category
+            ? state.category + "类里在这家买的共 " + total + " 样"
+            : "在这家买最划算的共 " + total + " 样";
+          h += '<section aria-label="' + esc(storeLine(store)) + '购物清单">' +
+            '<div class="sec-head"><span class="pill clay-tag font-display">' +
+            esc(storeLine(store)) + '</span><span class="note">' + esc(note) + "</span></div>";
+          if (!groups.length) {
+            h += '<p class="clay-inset empty-note">' + (state.category
+              ? "本周" + esc(state.category) + "类没有在这家最便宜的商品。"
+              : "本周没有哪样商品在这家最便宜。") + "</p>";
+          }
+          groups.forEach(function (g) {
+            h += '<h3 class="grp-head">' + esc(g.category) +
+              '<span class="note">' + g.rows.length + ' 样</span></h3>' +
+              '<ul class="rows clay-card">';
+            g.rows.forEach(function (r) { h += storeRowHtml(r.item, r.offer); });
+            h += "</ul>";
+          });
+          h += "</section>";
         } else {
           cats.forEach(function (c) {
             if (state.category && c.category !== state.category) return;
-            h += sectionHtml(c.category, c.items.length + " 样", [{ title: null, items: c.items }]);
+            if (!c.items.length) return;
+            h += '<section aria-label="' + esc(c.category) + '特价">' +
+              '<div class="sec-head"><span class="pill clay-tag font-display">' +
+              esc(c.category) + '</span><span class="note">' + c.items.length +
+              ' 样</span></div><ul class="rows clay-card">';
+            c.items.forEach(function (it) { h += rowHtml(it); });
+            h += "</ul></section>";
           });
         }
 
@@ -890,16 +948,14 @@
       function renderAll() { renderViewToggle(); renderCats(); renderContent(); }
 
       function renderHeader() {
-        var cats = buildMerged();
-        var total = cats.reduce(function (n, c) { return n + c.items.length; }, 0);
-        var staples = (DATA.staples || []).length;
+        var total = (DATA.categories || []).reduce(function (n, c) {
+          return n + (c.products || []).length;
+        }, 0);
         document.getElementById("week-title").textContent =
           fmtDate(DATA.valid_from) + " — " + fmtDate(DATA.valid_to);
         document.getElementById("week-sub").textContent =
-          "共 " + total + " 样（含 " + staples + " 样常备）· 大统华 T&T / Superstore SS / 88 Supermarket · " +
+          "共 " + total + " 样特价 · 大统华 T&T / Superstore SS / 88 Supermarket · " +
           fmtDateTime(DATA.generated_at) + " 生成";
-        document.getElementById("week-valid").textContent =
-          "有效期 " + DATA.valid_from + " – " + DATA.valid_to;
         document.getElementById("source-note").textContent = DATA.source_note || "";
       }
 
@@ -938,7 +994,6 @@
         var btn = e.target.closest("[data-view]");
         if (!btn) return;
         state.view = btn.getAttribute("data-view");
-        state.category = null;
         renderAll();
       });
       document.getElementById("store-toggle").addEventListener("click", function (e) {
@@ -949,9 +1004,9 @@
       });
       document.getElementById("cats-grid").addEventListener("click", function (e) {
         var btn = e.target.closest("[data-cat]");
-        if (!btn) return;
+        if (!btn || btn.disabled) return;
         var c = btn.getAttribute("data-cat");
-        state.category = state.category === c ? null : c;
+        state.category = c === "全部" ? null : c;
         renderAll();
       });
       document.getElementById("content").addEventListener("click", function (e) {
@@ -960,9 +1015,6 @@
         var rowId = btn.getAttribute("data-row");
         var idx = Number(btn.getAttribute("data-idx"));
         state.picked[rowId] = idx;
-        // Update only this row's chips + detail, in place. The same item
-        // can appear under several stores when tied for cheapest, so
-        // update every copy of the row on the page.
         document.querySelectorAll('button.chip[data-row="' + rowId + '"]').forEach(function (b) {
           var on = Number(b.getAttribute("data-idx")) === idx;
           b.classList.toggle("selected", on);
@@ -971,9 +1023,8 @@
         var item = ITEMS_BY_ID[rowId];
         if (!item) return;
         var offers = sortedOffers(item.offers || []);
-        document.querySelectorAll('[id="detail-' + rowId + '"]').forEach(function (detail) {
-          if (offers[idx]) detail.innerHTML = detailHtml(item, offers[idx]);
-        });
+        var detail = document.getElementById("detail-" + rowId);
+        if (detail && offers[idx]) detail.innerHTML = detailHtml(item, offers[idx]);
       });
     </script>
   </body>
